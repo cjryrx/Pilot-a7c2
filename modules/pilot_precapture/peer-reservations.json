@@ -1,0 +1,305 @@
+{
+  "schema": "pilot-precapture-peer-reservations/1",
+  "ranges": [
+    {
+      "chip": "cp",
+      "id": "fl23/Reserved Gamma block; old 46 rows and 19 modes are byte-identical",
+      "start": "0x1208b80",
+      "end": "0x1209aa0"
+    },
+    {
+      "chip": "ap",
+      "id": "fl23/Reserved 7 scalar-read veneers and converter; not reachable before publication",
+      "start": "0x51a7580",
+      "end": "0x51a7714"
+    },
+    {
+      "chip": "cp",
+      "id": "fl23/Unused volatile chroma slot 23, parameter 55",
+      "start": "0x17953c0",
+      "end": "0x1795400"
+    },
+    {
+      "chip": "cp",
+      "id": "fl23/Unused volatile matrix slot 23, parameter 55",
+      "start": "0x179a790",
+      "end": "0x179a9d0"
+    },
+    {
+      "chip": "cp",
+      "id": "fl23/Unused volatile chroma slot 25, parameter 56",
+      "start": "0x1795440",
+      "end": "0x1795480"
+    },
+    {
+      "chip": "cp",
+      "id": "fl23/Unused volatile matrix slot 25, parameter 56",
+      "start": "0x179ad90",
+      "end": "0x179afd0"
+    },
+    {
+      "chip": "cp",
+      "id": "fl23/Volatile parameter 55/56 chroma mapping",
+      "start": "0x1794de7",
+      "end": "0x1794de9"
+    },
+    {
+      "chip": "cp",
+      "id": "fl23/Volatile parameter 55/56 matrix mapping",
+      "start": "0x179627d",
+      "end": "0x179627f"
+    },
+    {
+      "chip": "cp",
+      "id": "fl23/movie mode19 fallback; movie mode20 fallback",
+      "start": "0x2404a4",
+      "end": "0x2404a8"
+    },
+    {
+      "chip": "cp",
+      "id": "fl23/FL2 still-photo parameter55",
+      "start": "0x240814",
+      "end": "0x240818"
+    },
+    {
+      "chip": "cp",
+      "id": "fl23/FL3 still-photo parameter56; movie-only gamma mode normalization",
+      "start": "0x24082e",
+      "end": "0x24084c"
+    },
+    {
+      "chip": "cp",
+      "id": "fl23/MakerNote 0xb020 names and ColorMode helper",
+      "start": "0x250e5e",
+      "end": "0x250eec"
+    },
+    {
+      "chip": "cp",
+      "id": "fl23/ColorMode out-of-range branch",
+      "start": "0x250efe",
+      "end": "0x250f00"
+    },
+    {
+      "chip": "cp",
+      "id": "fl23/SR2 0x7770 names",
+      "start": "0x251e14",
+      "end": "0x251e84"
+    },
+    {
+      "chip": "cp",
+      "id": "fl23/call movie gamma guard",
+      "start": "0x42b172",
+      "end": "0x42b17a"
+    },
+    {
+      "chip": "cp",
+      "id": "fl23/mode table low; mode table high",
+      "start": "0x42b1da",
+      "end": "0x42b1e2"
+    },
+    {
+      "chip": "cp",
+      "id": "fl23/gamma exclusive upper bound",
+      "start": "0x42b25c",
+      "end": "0x42b25e"
+    },
+    {
+      "chip": "cp",
+      "id": "fl23/gamma exclusive upper bound",
+      "start": "0x42b278",
+      "end": "0x42b27a"
+    },
+    {
+      "chip": "cp",
+      "id": "fl23/call movie gamma guard",
+      "start": "0x42b298",
+      "end": "0x42b2a0"
+    },
+    {
+      "chip": "cp",
+      "id": "fl23/gamma table address low; gamma table address high",
+      "start": "0x42b45a",
+      "end": "0x42b468"
+    },
+    {
+      "chip": "cp",
+      "id": "fl23/gamma table address low; gamma table address high",
+      "start": "0x42bd82",
+      "end": "0x42bd8e"
+    },
+    {
+      "chip": "cp",
+      "id": "fl23/gamma table address low; gamma table address high",
+      "start": "0x42bdd0",
+      "end": "0x42bddc"
+    },
+    {
+      "chip": "cp",
+      "id": "fl23/gamma table address low; gamma table address high",
+      "start": "0x42beb6",
+      "end": "0x42bebe"
+    },
+    {
+      "chip": "cp",
+      "id": "fl23/matrix parameter bound",
+      "start": "0x75109e",
+      "end": "0x7510a0"
+    },
+    {
+      "chip": "cp",
+      "id": "fl23/strict primary chroma whitelist",
+      "start": "0x7512f6",
+      "end": "0x751306"
+    },
+    {
+      "chip": "cp",
+      "id": "fl23/new parameters use primary chroma map",
+      "start": "0x751332",
+      "end": "0x751334"
+    },
+    {
+      "chip": "cp",
+      "id": "fl23/strict secondary chroma whitelist",
+      "start": "0x751652",
+      "end": "0x75166c"
+    },
+    {
+      "chip": "cp",
+      "id": "fl23/new parameters use secondary chroma map",
+      "start": "0x7516b4",
+      "end": "0x7516b6"
+    },
+    {
+      "chip": "cp",
+      "id": "fl23/gamma exclusive upper bound",
+      "start": "0xad7404",
+      "end": "0xad7406"
+    },
+    {
+      "chip": "cp",
+      "id": "fl23/gamma table address low; gamma table address high",
+      "start": "0xad7436",
+      "end": "0xad7442"
+    },
+    {
+      "chip": "ap",
+      "id": "fl23/Converter entry",
+      "start": "0x3528804",
+      "end": "0x3528808"
+    },
+    {
+      "chip": "ap",
+      "id": "fl23/Scalar binding read: 0x1b605d8",
+      "start": "0x1b605d8",
+      "end": "0x1b605dc"
+    },
+    {
+      "chip": "ap",
+      "id": "fl23/Scalar binding read: 0x21aff18",
+      "start": "0x21aff18",
+      "end": "0x21aff1c"
+    },
+    {
+      "chip": "ap",
+      "id": "fl23/Scalar binding read: 0x21b0468",
+      "start": "0x21b0468",
+      "end": "0x21b046c"
+    },
+    {
+      "chip": "ap",
+      "id": "fl23/Scalar binding read: 0x2616a5c",
+      "start": "0x2616a5c",
+      "end": "0x2616a60"
+    },
+    {
+      "chip": "ap",
+      "id": "fl23/Scalar binding read: 0x310f7b4",
+      "start": "0x310f7b4",
+      "end": "0x310f7b8"
+    },
+    {
+      "chip": "ap",
+      "id": "fl23/Scalar binding read: 0x311b5f0",
+      "start": "0x311b5f0",
+      "end": "0x311b5f4"
+    },
+    {
+      "chip": "ap",
+      "id": "fl23/Scalar binding read: 0x321143c",
+      "start": "0x321143c",
+      "end": "0x3211440"
+    },
+    {
+      "chip": "ap",
+      "id": "fl23/Scalar binding read: 0x1e632b8",
+      "start": "0x1e632b8",
+      "end": "0x1e632bc"
+    },
+    {
+      "chip": "ap",
+      "id": "fl23/Scalar binding read: 0x1ec9ff8",
+      "start": "0x1ec9ff8",
+      "end": "0x1ec9ffc"
+    },
+    {
+      "chip": "ap",
+      "id": "fl23/Scalar binding read: 0x1ed71e0",
+      "start": "0x1ed71e0",
+      "end": "0x1ed71e4"
+    },
+    {
+      "chip": "ap",
+      "id": "fl23/Scalar binding read: 0x1eda91c",
+      "start": "0x1eda91c",
+      "end": "0x1eda920"
+    },
+    {
+      "chip": "ap",
+      "id": "fl23/Scalar binding read: 0x1edc2a8",
+      "start": "0x1edc2a8",
+      "end": "0x1edc2ac"
+    },
+    {
+      "chip": "ap",
+      "id": "fl23/Scalar binding read: 0x1eddd18",
+      "start": "0x1eddd18",
+      "end": "0x1eddd1c"
+    },
+    {
+      "chip": "ap",
+      "id": "fl23/Scalar binding read: 0x1ef2af4",
+      "start": "0x1ef2af4",
+      "end": "0x1ef2af8"
+    },
+    {
+      "chip": "ap",
+      "id": "fl23/Scalar binding read: 0x1f61efc",
+      "start": "0x1f61efc",
+      "end": "0x1f61f00"
+    },
+    {
+      "chip": "ap",
+      "id": "fl23/two selection capabilities",
+      "start": "0x4b2ed19",
+      "end": "0x4b2ed1b"
+    },
+    {
+      "chip": "ap",
+      "id": "fl23/FL2 menu product flag; live column9",
+      "start": "0x59992ca",
+      "end": "0x59992cc"
+    },
+    {
+      "chip": "ap",
+      "id": "fl23/FL3 menu product flag; live column9",
+      "start": "0x5999382",
+      "end": "0x5999384"
+    },
+    {
+      "chip": "ap",
+      "id": "fl23/ap-island",
+      "start": "0x51a7580",
+      "end": "0x51a7714"
+    }
+  ]
+}

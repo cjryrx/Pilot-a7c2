@@ -1,0 +1,41 @@
+{
+  "schema": "pilot-fork-module-contract/1",
+  "stem": "PCAP",
+  "source_directory": "modules/pilot_precapture",
+  "abi": 2,
+  "format": "original Pilot",
+  "manifest": "/pilot/modules.txt",
+  "module": "/pilot/PCAP.so",
+  "config": "/pilot/modules/PCAP/config.txt",
+  "runtime_paths_use_8_3_components": true,
+  "config_key": "mode",
+  "config_default": "audit",
+  "config_extra_keys_allowed": false,
+  "changes_require_restart": true,
+  "immediate_actions": [],
+  "module_lifetime": "resident until process teardown",
+  "modes": {
+    "audit": "firmware and idle preflight, no AP/CP feature writes; Pilot log/status writes allowed",
+    "apply": "ordered RAM state/payload/hook installation",
+    "off": "skip this init; not a runtime uninstall"
+  },
+  "optional_loader_probes": [],
+  "status_file": "state.txt",
+  "effective_window_max_ms": 800,
+  "custom_seconds_supported": false,
+  "dependencies": {
+    "ap_bridge_start": "0x51a7300",
+    "ap_bridge_end": "0x51a7578",
+    "ap_load0_filesz_memsz": "0x51a7714",
+    "cp_initialized_size": "0x142aa0",
+    "cp_runtime_size": "0x97d000",
+    "cp_private_start": "0x1b86000",
+    "cp_private_used_end": "0x1b86fe8",
+    "cp_reserved_end": "0x1b87000",
+    "transport": "reviewed A7C II Pilot CP v4, no ACK never implies v3 fallback"
+  },
+  "persistent_firmware_or_settings_writes": false,
+  "warm_boot_reinitialization_verified": false,
+  "hardware_function_verified": false,
+  "camera_io_in_module_migration": false
+}

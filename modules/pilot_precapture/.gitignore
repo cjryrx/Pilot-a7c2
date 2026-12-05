@@ -1,0 +1,12 @@
+/build/
+private/
+__pycache__/
+*.pyc
+*.so
+*.dll
+*.pdb
+*.zip
+*.elf
+*.bin
+*.private.h
+*.private.json

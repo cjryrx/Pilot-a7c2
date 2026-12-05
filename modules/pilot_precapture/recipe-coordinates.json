@@ -1,0 +1,323 @@
+{
+  "schema": "pilot-precapture-source-coordinates/1",
+  "description": "Addresses only; original and replacement bytes are supplied/generated locally, never stored here.",
+  "recipe_sha256": "8ac6e1b20df50acb851e589a2c142eba09e13b4acdccb4b37f0024d6a2266761",
+  "entries": {
+    "cp_bridge": {
+      "chip": "cp",
+      "file_offset": "0xb27480",
+      "runtime_va": "0xc2f480",
+      "plain_offset": "0x42bed680"
+    },
+    "cp_prequeue": {
+      "chip": "cp",
+      "file_offset": "0xb27940",
+      "runtime_va": "0xc2f940",
+      "plain_offset": "0x42bedb40"
+    },
+    "cp_vdf_token": {
+      "chip": "cp",
+      "file_offset": "0xb27990",
+      "runtime_va": "0xc2f990",
+      "plain_offset": "0x42bedb90"
+    },
+    "ap_bridge": {
+      "chip": "ap",
+      "file_offset": "0x51a6d00",
+      "runtime_va": "0x51a6d00",
+      "plain_offset": "0x2ca8b700"
+    },
+    "cp_raw_pressure": {
+      "chip": "cp",
+      "file_offset": "0xb27c00",
+      "runtime_va": "0xc2fc00",
+      "plain_offset": "0x42bede00"
+    },
+    "cp_lamp_filter": {
+      "chip": "cp",
+      "file_offset": "0xb27d40",
+      "runtime_va": "0xc2fd40",
+      "plain_offset": "0x42bedf40"
+    },
+    "cp_receiver_pair": {
+      "chip": "cp",
+      "file_offset": "0xb27da0",
+      "runtime_va": "0xc2fda0",
+      "plain_offset": "0x42bedfa0"
+    },
+    "cp_fastoff": {
+      "chip": "cp",
+      "file_offset": "0xb27e68",
+      "runtime_va": "0xc2fe68",
+      "plain_offset": "0x42bee068"
+    },
+    "scalar_00": {
+      "chip": "ap",
+      "file_offset": "0x60",
+      "runtime_va": "0x60",
+      "plain_offset": "0x272d0260"
+    },
+    "scalar_01": {
+      "chip": "ap",
+      "file_offset": "0x68",
+      "runtime_va": "0x68",
+      "plain_offset": "0x272d0268"
+    },
+    "scalar_02": {
+      "chip": "ap",
+      "file_offset": "0x1bcfc34",
+      "runtime_va": "0x1bcfc34",
+      "plain_offset": "0x290bc234"
+    },
+    "scalar_03": {
+      "chip": "ap",
+      "file_offset": "0x1bcfc6c",
+      "runtime_va": "0x1bcfc6c",
+      "plain_offset": "0x290bc26c"
+    },
+    "scalar_04": {
+      "chip": "ap",
+      "file_offset": "0x1bcfca4",
+      "runtime_va": "0x1bcfca4",
+      "plain_offset": "0x290bc2a4"
+    },
+    "scalar_05": {
+      "chip": "ap",
+      "file_offset": "0x338db78",
+      "runtime_va": "0x338db78",
+      "plain_offset": "0x2aa53d78"
+    },
+    "scalar_06": {
+      "chip": "ap",
+      "file_offset": "0x352d564",
+      "runtime_va": "0x352d564",
+      "plain_offset": "0x2abf4f64"
+    },
+    "scalar_07": {
+      "chip": "ap",
+      "file_offset": "0x352d56c",
+      "runtime_va": "0x352d56c",
+      "plain_offset": "0x2abf4f6c"
+    },
+    "scalar_08": {
+      "chip": "ap",
+      "file_offset": "0x59d4146",
+      "runtime_va": "0x59e4146",
+      "plain_offset": "0x2d340f46"
+    },
+    "scalar_09": {
+      "chip": "ap",
+      "file_offset": "0x5a40ef2",
+      "runtime_va": "0x5a50ef2",
+      "plain_offset": "0x2d3ae0f2"
+    },
+    "scalar_10": {
+      "chip": "ap",
+      "file_offset": "0x5a40faa",
+      "runtime_va": "0x5a50faa",
+      "plain_offset": "0x2d3ae1aa"
+    },
+    "scalar_11": {
+      "chip": "ap",
+      "file_offset": "0x5a7895c",
+      "runtime_va": "0x5a8895c",
+      "plain_offset": "0x2d3e5f5c"
+    },
+    "scalar_20": {
+      "chip": "cp",
+      "file_offset": "0x20128",
+      "runtime_va": "0x128128",
+      "plain_offset": "0x420e6328"
+    },
+    "scalar_21": {
+      "chip": "cp",
+      "file_offset": "0x20140",
+      "runtime_va": "0x128140",
+      "plain_offset": "0x420e6340"
+    },
+    "scalar_22": {
+      "chip": "cp",
+      "file_offset": "0x350ac4",
+      "runtime_va": "0x458ac4",
+      "plain_offset": "0x42416cc4"
+    },
+    "scalar_23": {
+      "chip": "cp",
+      "file_offset": "0x350e7c",
+      "runtime_va": "0x458e7c",
+      "plain_offset": "0x4241707c"
+    },
+    "scalar_24": {
+      "chip": "cp",
+      "file_offset": "0x350e80",
+      "runtime_va": "0x458e80",
+      "plain_offset": "0x42417080"
+    },
+    "scalar_25": {
+      "chip": "cp",
+      "file_offset": "0x350ee2",
+      "runtime_va": "0x458ee2",
+      "plain_offset": "0x424170e2"
+    },
+    "scalar_26": {
+      "chip": "cp",
+      "file_offset": "0x36d01a",
+      "runtime_va": "0x47501a",
+      "plain_offset": "0x4243321a"
+    },
+    "scalar_27": {
+      "chip": "cp",
+      "file_offset": "0x372140",
+      "runtime_va": "0x47a140",
+      "plain_offset": "0x42438340"
+    },
+    "scalar_28": {
+      "chip": "cp",
+      "file_offset": "0x379b52",
+      "runtime_va": "0x481b52",
+      "plain_offset": "0x4243fd52"
+    },
+    "scalar_29": {
+      "chip": "cp",
+      "file_offset": "0x379b66",
+      "runtime_va": "0x481b66",
+      "plain_offset": "0x4243fd66"
+    },
+    "scalar_30": {
+      "chip": "cp",
+      "file_offset": "0x379b76",
+      "runtime_va": "0x481b76",
+      "plain_offset": "0x4243fd76"
+    },
+    "scalar_31": {
+      "chip": "cp",
+      "file_offset": "0x3ad1d0",
+      "runtime_va": "0x4b51d0",
+      "plain_offset": "0x424733d0"
+    },
+    "scalar_32": {
+      "chip": "cp",
+      "file_offset": "0x3ad1d4",
+      "runtime_va": "0x4b51d4",
+      "plain_offset": "0x424733d4"
+    },
+    "scalar_33": {
+      "chip": "cp",
+      "file_offset": "0x3ad55a",
+      "runtime_va": "0x4b555a",
+      "plain_offset": "0x4247375a"
+    },
+    "scalar_34": {
+      "chip": "cp",
+      "file_offset": "0x3ad5b4",
+      "runtime_va": "0x4b55b4",
+      "plain_offset": "0x424737b4"
+    },
+    "scalar_35": {
+      "chip": "cp",
+      "file_offset": "0x9da3da",
+      "runtime_va": "0xae23da",
+      "plain_offset": "0x42aa05da"
+    },
+    "scalar_36": {
+      "chip": "cp",
+      "file_offset": "0xa0189c",
+      "runtime_va": "0xb0989c",
+      "plain_offset": "0x42ac7a9c"
+    },
+    "scalar_37": {
+      "chip": "cp",
+      "file_offset": "0xa09b78",
+      "runtime_va": "0xb11b78",
+      "plain_offset": "0x42acfd78"
+    },
+    "scalar_38": {
+      "chip": "cp",
+      "file_offset": "0xa09d32",
+      "runtime_va": "0xb11d32",
+      "plain_offset": "0x42acff32"
+    },
+    "scalar_39": {
+      "chip": "cp",
+      "file_offset": "0xa09f46",
+      "runtime_va": "0xb11f46",
+      "plain_offset": "0x42ad0146"
+    },
+    "scalar_40": {
+      "chip": "cp",
+      "file_offset": "0xa0dea0",
+      "runtime_va": "0xb15ea0",
+      "plain_offset": "0x42ad40a0"
+    },
+    "scalar_41": {
+      "chip": "cp",
+      "file_offset": "0xa0f422",
+      "runtime_va": "0xb17422",
+      "plain_offset": "0x42ad5622"
+    },
+    "scalar_42": {
+      "chip": "cp",
+      "file_offset": "0xd6fb5c",
+      "runtime_va": "0xe77b5c",
+      "plain_offset": "0x42e35d5c"
+    },
+    "scalar_43": {
+      "chip": "cp",
+      "file_offset": "0xff4670",
+      "runtime_va": "0x10fc670",
+      "plain_offset": "0x430ba870"
+    },
+    "scalar_44": {
+      "chip": "cp",
+      "file_offset": "0xff4684",
+      "runtime_va": "0x10fc684",
+      "plain_offset": "0x430ba884"
+    },
+    "scalar_45": {
+      "chip": "cp",
+      "file_offset": "0x1101000",
+      "runtime_va": "0x1209000",
+      "plain_offset": "0x431c7200"
+    },
+    "scalar_46": {
+      "chip": "cp",
+      "file_offset": "0x1101004",
+      "runtime_va": "0x1209004",
+      "plain_offset": "0x431c7204"
+    },
+    "scalar_47": {
+      "chip": "cp",
+      "file_offset": "0x110101c",
+      "runtime_va": "0x120901c",
+      "plain_offset": "0x431c721c"
+    },
+    "scalar_48": {
+      "chip": "cp",
+      "file_offset": "0x1101020",
+      "runtime_va": "0x1209020",
+      "plain_offset": "0x431c7220"
+    },
+    "scalar_49": {
+      "chip": "cp",
+      "file_offset": "0x1101034",
+      "runtime_va": "0x1209034",
+      "plain_offset": "0x431c7234"
+    },
+    "scalar_50": {
+      "chip": "cp",
+      "file_offset": "0x1101038",
+      "runtime_va": "0x1209038",
+      "plain_offset": "0x431c7238"
+    }
+  },
+  "excluded_wbi_ids": [
+    "scalar_12",
+    "scalar_13",
+    "scalar_14",
+    "scalar_15",
+    "scalar_16",
+    "scalar_17",
+    "scalar_18",
+    "scalar_19"
+  ]
+}

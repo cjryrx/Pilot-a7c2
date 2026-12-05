@@ -6,7 +6,9 @@
 
 本 Fork 整理了 A7C II 2.01 的 SD 识别、原生文件读写、模块加载检查和失败处理修复。代码及验证范围见 [A7C II 运行时修复说明](docs/A7C2_RUNTIME_STABILITY.md)。A6700 保留原有后端。当前提交是源码和测试，不包含机身固件、设备备份或预拍摄安装包；后文保留上游项目介绍，其中的功能和实机结论不自动代表本 Fork 的全部组合已经验证。
 
-本仓库只发布补丁源码、补丁描述、构建工具及相关文档，不发布原厂或修改后的完整固件。固件输入、编译产物和机身备份请留在本地。当前分支也移除了上游附带的预编译补丁与刷写工具；使用前须在本地准备对应构建产物，不能直接沿用后文对已附带二进制文件的假设。
+Git 中只保存补丁源码、补丁描述、构建工具及相关文档；Release 可发布明确列出的独立模块补丁，不发布原厂或修改后的完整固件。固件输入和机身备份须留在本地。当前分支也移除了上游附带的预编译补丁与刷写工具；使用前须在本地准备对应构建产物，不能直接沿用后文对已附带二进制文件的假设。
+
+[PCAP 预拍摄模块](https://github.com/cjryrx/Pilot-a7c2/releases/tag/pcap-v0.1.0-a7c2-2.01) 已作为实验版发布。它需要配套的 AP/CP 基础组件和独立启用逻辑，不是通用上游 Pilot 的即装即用模块。安装条件及本次实测范围见 [PCAP Release 说明](modules/pilot_precapture/RELEASE.zh-CN.md)。PCAP 沿用原作者 cjryrx 的非商业研究许可证，不适用框架的 MIT 许可证。
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Platform](https://img.shields.io/badge/Platform-AArch64%20%2F%20BIONZ%20XR-blue)](docs/USAGE.md)

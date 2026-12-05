@@ -1,0 +1,13 @@
+{
+  "schema": "pilot-module-source-migration/1",
+  "migration_date": "2026-12-04",
+  "files": {
+    "pilot_precapture.c": {
+      "reviewed_source_sha256": "67ffa8803387aef4efa7a49d083953ec8c78f5e21e43d1dd117751cfd7a78931",
+      "integrated_source_sha256": "67ffa8803387aef4efa7a49d083953ec8c78f5e21e43d1dd117751cfd7a78931",
+      "change": "byte-identical"
+    }
+  },
+  "generation_migrated_from_sha256": "cb34d4cd431149e619dd988143b1fee6e9b2c3f62d9f0d58e287ee0becab0910",
+  "coordinates_verified_from_local_audit_sha256": "5e6912fd0eac54f014c7429a8d7887812bab908abc48793066394ed4311a0834"
+}

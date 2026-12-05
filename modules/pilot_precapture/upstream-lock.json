@@ -1,0 +1,25 @@
+{
+  "repository": "https://github.com/cjryrx/a7c2-precapture",
+  "commit": "7c16e4911963209ff84f57e94744c059d19d2891",
+  "files": {
+    "patches/recipe.json": "8ac6e1b20df50acb851e589a2c142eba09e13b4acdccb4b37f0024d6a2266761",
+    "LICENSE": "3563d0681dae83cd956a8d4f753a0f6ee2063fb406eefe8d3cfae97ec48012c6",
+    "THIRD_PARTY_NOTICES.md": "0a4dd80a4942d00dbc254cd328d7ce3c4dbcaef46c6a5cd256ebe6a190000f3e",
+    "patches/ap_bridge.S": "7ca0383a8e716864547d2d27a8fcf3092fe857193e85c7ca67739c0b44674fbc",
+    "patches/cp_bridge.S": "b9eb0c5e47dd499f46af107197525dc161158f8f8cc928c638ac6b1cc67b2693",
+    "patches/cp_fastoff.S": "71b2d2a9b2a155ef294a1559043f7cd782bdc2c698127fcad6778758e4bf0f2c",
+    "patches/cp_lamp_filter.S": "55fdddca6b07b044ee0d833a54305a72bce248a04650f91d64456cf5e907ee5e",
+    "patches/cp_prequeue.S": "5098f7ddbfc1daee703b860f9d55356f86471bb4ecacdc40ab8a7fe630977417",
+    "patches/cp_raw_pressure.S": "eef0ebf8e29461666c877ee83032e851a5f4ab785f866b9b5e569027d545dd4c",
+    "patches/cp_receiver_pair.S": "f85d6f78102a6cc05f91514ef5d109599ca72681daa628e520a10372176b19a2",
+    "patches/cp_vdf_token.S": "f456aebaf418f7a60632a0dc55186e7f92a8c58c585f5b3d785222335bfa89ea",
+    "patches/ap_bridge.ld": "38690f8edbb79c1081ceb668e17fe4f9b6c0f94a73363e1fc97463a16f67a7e4",
+    "patches/cp_bridge.ld": "c8d05f81a7d085a1eb3f97887ba7596922078666be5ce73c6e2c2b672a6512fe",
+    "patches/cp_fastoff.ld": "0f7b838da8b68d2fbc6980ca019c3f6b4eb32707a85011e0d5f87996e691a298",
+    "patches/cp_lamp_filter.ld": "0748bfa6a333e10499219a278f69ac3e0c4a052c6ebeeb22d2a26284066ab8bb",
+    "patches/cp_prequeue.ld": "233d0c70b255fdeeccf91ea89b73a440e4218f608b9c6867ef0979a79665d059",
+    "patches/cp_raw_pressure.ld": "1207ebe50a811fab2aa5fc322166ce6e41f5f1bbbc523f39593839e62a9e6ad3",
+    "patches/cp_receiver_pair.ld": "822acaff8d02e6551ef37d9a190086aef82658b8ee762275592c86302ea71a59",
+    "patches/cp_vdf_token.ld": "39c534f2f52a272d69f8232b2d4c8b362ccddf5b3d823ef4b4d6ca677a3e3a5a"
+  }
+}

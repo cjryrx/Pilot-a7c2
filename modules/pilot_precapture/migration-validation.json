@@ -1,0 +1,144 @@
+{
+  "schema": "pilot-module-migration-validation/1",
+  "status": "PASS",
+  "original_binary_sha256": "440b0a467a1e77dc2e7f8ce0d28f90cbcfcc1c1a04b8d61573ec0e511969a74c",
+  "integrated_binary_sha256": "d60946c6f464a81afc2e53d85b23e5d63d006ab2a5978cedbda28786bf0f42d0",
+  "runtime_c_byte_identical": true,
+  "all_program_headers_equal": true,
+  "elf_header_changes": {
+    "e_shoff": [
+      49432,
+      49472
+    ]
+  },
+  "load_segments": [
+    {
+      "va": "0x0",
+      "file_bytes": 19764,
+      "memory_bytes": 19764,
+      "bytes_equal_except_nonruntime_section_offset": true
+    },
+    {
+      "va": "0x14d34",
+      "file_bytes": 3420,
+      "memory_bytes": 3420,
+      "bytes_equal_except_nonruntime_section_offset": true
+    },
+    {
+      "va": "0x25a90",
+      "file_bytes": 2384,
+      "memory_bytes": 5488,
+      "bytes_equal_except_nonruntime_section_offset": true
+    },
+    {
+      "va": "0x363e0",
+      "file_bytes": 0,
+      "memory_bytes": 8200,
+      "bytes_equal_except_nonruntime_section_offset": true
+    }
+  ],
+  "all_allocated_sections_byte_equal": [
+    {
+      "name": ".dynsym",
+      "va": "0x238",
+      "bytes": 96,
+      "sha256": "13d7e65408ff62039945dff83b9ce3b63e7f16ebadd746d7a54b7ad1f5d4e460"
+    },
+    {
+      "name": ".gnu.hash",
+      "va": "0x298",
+      "bytes": 36,
+      "sha256": "978eb2a96fbb8168b0846dc37b4f73d8d8cbcb28b79ca7596283492b8ecbe4f2"
+    },
+    {
+      "name": ".hash",
+      "va": "0x2bc",
+      "bytes": 40,
+      "sha256": "ce8aa0c1da33ffb0ba1b5dd91fb9efaec3dfb126997821f188d4ec6758648f09"
+    },
+    {
+      "name": ".dynstr",
+      "va": "0x2e4",
+      "bytes": 79,
+      "sha256": "7a41b9a9c40c8f7c803ff8529d5494f8b30c14bcc4083fd0358a0e6dd2f7d0b3"
+    },
+    {
+      "name": ".rela.dyn",
+      "va": "0x338",
+      "bytes": 3096,
+      "sha256": "8b72cd1ff8e07b0e108edd580b5e540b50af11029a811ddcd2384444cc6c6086"
+    },
+    {
+      "name": ".rela.plt",
+      "va": "0xf50",
+      "bytes": 24,
+      "sha256": "d193f0478e4c9e886994622b972425c8efad780316f231ea5bf4c385a1279224"
+    },
+    {
+      "name": ".rodata",
+      "va": "0xf70",
+      "bytes": 15088,
+      "sha256": "f4ce0cc3873c857e9f9d3c714609c20eb30b03f096d55f302e6a61e5adbc5547"
+    },
+    {
+      "name": ".eh_frame_hdr",
+      "va": "0x4a60",
+      "bytes": 100,
+      "sha256": "b20e5abbe0bbbf938d6a8aa5911cfea874e071df775192990d56a0fa134e7fe0"
+    },
+    {
+      "name": ".eh_frame",
+      "va": "0x4ac8",
+      "bytes": 620,
+      "sha256": "5a15f4b897d06c792141b8d7c8c151293d6dab067d01b15dbd6b62ebd26a37bf"
+    },
+    {
+      "name": ".text",
+      "va": "0x14d34",
+      "bytes": 3364,
+      "sha256": "5b40dac274983b9781476243f7072a17a2c6a862e6220e804b760a81b9f5acfa"
+    },
+    {
+      "name": ".plt",
+      "va": "0x15a60",
+      "bytes": 48,
+      "sha256": "f967d30d8b75d439706f644200155242399f582bf8e36a496b535c44fcb32c4f"
+    },
+    {
+      "name": ".data.rel.ro",
+      "va": "0x25a90",
+      "bytes": 2064,
+      "sha256": "33da8538993cf8e9ad4a55dc5838ef1322d428cc55dd686e3a2155ccd4fd13f4"
+    },
+    {
+      "name": ".dynamic",
+      "va": "0x262a0",
+      "bytes": 288,
+      "sha256": "8e2bbce01f6ee04260ad9f658fb706ffe7ae988d90f107d66f6d7a14277de8b4"
+    },
+    {
+      "name": ".got.plt",
+      "va": "0x263c0",
+      "bytes": 32,
+      "sha256": "2a6ad3389f1e8c2a02ca8566ebdaa2a3ed36b930a3c2ee5d64e3176e4978ace3"
+    },
+    {
+      "name": ".relro_padding",
+      "va": "0x263e0",
+      "bytes": 3104,
+      "sha256": "03dedcf82b046e5395cfaed63d623f1ccb7ca80f4d1c96b3ae19bec9873c3372"
+    },
+    {
+      "name": ".bss",
+      "va": "0x363e0",
+      "bytes": 8200,
+      "sha256": "b9e4441d2f07bdabc890d642271683007fca1dbb53b340a661ee479c5a03dd6f"
+    }
+  ],
+  "runtime_plan_entries_equal": 43,
+  "host_tests": 27,
+  "actual_payload_cases": 13,
+  "camera_io": false,
+  "qemu": false,
+  "hardware_function_verified": false
+}

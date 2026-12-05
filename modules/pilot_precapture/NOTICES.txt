@@ -1,0 +1,27 @@
+Original author: cjryrx, https://github.com/cjryrx/a7c2-precapture
+Pinned donor commit: 7c16e4911963209ff84f57e94744c059d19d2891.
+Original code and derivatives retain the A7C2 Pre-Capture Research-Only
+Non-Commercial License 1.0. See LICENSE.precapture.txt in full.
+
+Pilot Fork changes: relocated AP bridge and CP state to avoid shared-base
+conflicts; Pilot ABI 2 preflight; ordered RAM installation and readback;
+bounded failure handling; explicit-input standalone build and local fixtures.
+The runtime migration itself is byte-identical to the reviewed adaptation.
+These changes do not imply endorsement by cjryrx.
+
+Himpq / Pilot: MIT, preserved in LICENSE.Pilot.txt. The common builder pattern
+follows the sibling Pilot Fork modules; this does not relicense the donor's
+noncommercial code. Third-party notices are preserved verbatim in
+THIRD_PARTY_NOTICES.upstream.md; its references describe the original project,
+and no DAT codec, firmware key or firmware binary is vendored here.
+
+No whole Sony firmware, camera backup, service identity, authentication log,
+generated firmware table or installer is included in the tracked source.
+Local generated payload/preimage tables and compiled files stay in ignored
+build/private or an explicitly chosen external output. They are not source
+release material. The local SD ZIP contains a derived module for the user's
+own noncommercial research; it does not grant rights in Sony firmware.
+
+The work is experimental. Retain the complete donor risk notices and
+disclaimer for any permitted redistribution. This local preparation does
+not publish or upload any artifact and does not claim hardware acceptance.
