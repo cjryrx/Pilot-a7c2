@@ -1,8 +1,8 @@
 """Portable host regression tests; no camera, firmware dump or QEMU needed.
 
 Run on Linux: python3 patch/tests/test_a7c2_runtime.py
-CC can select another native C compiler. The synthetic module is never loaded:
-only its ELF header machine ID is changed to exercise the AArch64 parser.
+CC can select another native C compiler. The synthetic AArch64 ELF has no
+section table and is never loaded or executed.
 """
 import ctypes
 import os
@@ -15,6 +15,33 @@ import unittest
 
 PATCH = Path(__file__).resolve().parents[1]
 BACKEND = PATCH / 'a7c2'
+
+
+def synthetic_module():
+    """A minimal ELF authored here, independent of host linker layout."""
+    data = bytearray(0x10008)
+    ident = b'\x7fELF\x02\x01\x01' + bytes(9)
+    struct.pack_into('<16sHHIQQQIHHHHHH', data, 0, ident, 3, 183, 1,
+                     0, 64, 0, 0, 64, 56, 4, 0, 0, 0)
+    headers = [(1, 4, 0, 0, 0, 0x400, 0x400, 0x10000),
+               (1, 5, 0x10000, 0x10000, 0, 8, 8, 0x10000),
+               (2, 4, 0x180, 0x180, 0, 96, 96, 8),
+               (0x6474e551, 6, 0, 0, 0, 0, 0, 16)]
+    for i, header in enumerate(headers):
+        struct.pack_into('<IIQQQQQQ', data, 64 + i * 56, *header)
+    names = b'\0pilot_module_model_a7c2\0pilot_module_init\0'
+    fields = [(4, 0x200), (5, 0x250), (10, len(names)),
+              (6, 0x280), (11, 24), (0, 0)]
+    for i, field in enumerate(fields):
+        struct.pack_into('<QQ', data, 0x180 + i * 16, *field)
+    struct.pack_into('<6I', data, 0x200, 1, 3, 1, 0, 2, 0)
+    data[0x250:0x250 + len(names)] = names
+    struct.pack_into('<IBBHQQ', data, 0x280 + 24, 1, 0x11, 0, 1, 0x380, 5)
+    struct.pack_into('<IBBHQQ', data, 0x280 + 48,
+                     names.index(b'pilot_module_init'), 0x12, 0, 2, 0x10000, 8)
+    data[0x380:0x385] = b'a7c2\0'
+    data[0x10000:] = bytes.fromhex('00008052c0035fd6')  # mov w0,0; ret
+    return data
 
 
 class RuntimeTests(unittest.TestCase):
@@ -53,18 +80,7 @@ class RuntimeTests(unittest.TestCase):
         check = library.pilot_module_elf_check
         check.argtypes = [ctypes.c_void_p, ctypes.c_size_t]
         check.restype = ctypes.c_int
-        source = self.out / 'module.c'
-        # A zero return can compile to only three x86 bytes with GCC, below
-        # the parser's four-byte minimum for an AArch64 function. This fake
-        # export is never called; keep its extent valid for either compiler.
-        source.write_text('const char pilot_module_model_a7c2[]="a7c2";\n'
-                          '__attribute__((aligned(4))) '
-                          'int pilot_module_init(void *p) {(void)p;return 17;}\n')
-        fixture = self.out / 'module.so'
-        self.compile([source], fixture, ['-shared', '-fPIC', '-nostdlib',
-                     '-Wl,--hash-style=both', '-Wl,-z,max-page-size=65536'])
-        data = bytearray(fixture.read_bytes())
-        struct.pack_into('<H', data, 18, 183)  # EM_AARCH64; never executed.
+        data = synthetic_module()
         def accepted(raw):
             value = ctypes.create_string_buffer(bytes(raw))
             return bool(check(value, len(raw)))
