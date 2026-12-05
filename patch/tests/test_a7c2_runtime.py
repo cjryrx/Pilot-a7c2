@@ -54,8 +54,12 @@ class RuntimeTests(unittest.TestCase):
         check.argtypes = [ctypes.c_void_p, ctypes.c_size_t]
         check.restype = ctypes.c_int
         source = self.out / 'module.c'
+        # A zero return can compile to only three x86 bytes with GCC, below
+        # the parser's four-byte minimum for an AArch64 function. This fake
+        # export is never called; keep its extent valid for either compiler.
         source.write_text('const char pilot_module_model_a7c2[]="a7c2";\n'
-                          'int pilot_module_init(void *p) {(void)p;return 0;}\n')
+                          '__attribute__((aligned(4))) '
+                          'int pilot_module_init(void *p) {(void)p;return 17;}\n')
         fixture = self.out / 'module.so'
         self.compile([source], fixture, ['-shared', '-fPIC', '-nostdlib',
                      '-Wl,--hash-style=both', '-Wl,-z,max-page-size=65536'])
