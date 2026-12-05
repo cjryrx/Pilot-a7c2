@@ -14,6 +14,8 @@ extern "C" {
 #define PILOT_ABI_VERSION 2u
 #define PILOT_VERSION_STRING "Pilot v0.2.0"
 #define PILOT_MODULE_INIT_SYMBOL "pilot_module_init"
+#define PILOT_MODULE_READY_SYMBOL "pilot_module_ready_v1"
+#define PILOT_MODULE_COMPLETION_SYMBOL "pilot_module_completion_v1"
 #define PILOT_MODULE_FILE_TRANSFER_MAX (1024u * 1024u)
 #define PILOT_CP_MEM_TRANSFER_MAX 4096u
 
@@ -157,6 +159,15 @@ typedef struct PilotApi {
 } PilotApi;
 
 typedef PilotStatus (*PilotModuleInit)(const PilotApi *api);
+
+/* Optional Fork probes; the PilotApi ABI/layout stays at version 2.
+ * These functions must be read-only and repeatable: no allocation, hooks,
+ * queueing, persistence or module-init state changes. OK means ready/complete,
+ * DISABLED means pending, any other value is terminal. The loader bounds its
+ * polling and calls pilot_module_init exactly once. Without these symbols the
+ * original Pilot init-return completion contract is preserved. */
+typedef PilotStatus (*PilotModuleReady)(const PilotApi *api);
+typedef PilotStatus (*PilotModuleCompletion)(void);
 
 /* The framework bootstrap exports are model-specific.  A module usually does
  * not call this directly: pilot_module_init() receives the API table. */

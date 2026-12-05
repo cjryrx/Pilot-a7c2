@@ -17,16 +17,38 @@ pilot_output=${PILOT_OUT:-$pilot_root/build/$pilot_soname}
 pilot_build=$(mktemp -d /tmp/pilot-dso-build.XXXXXX)
 trap 'rm -rf "$pilot_build"' EXIT
 
+# Hide compiler-support exports as well as C symbols. Otherwise a compiler's
+# runtime can defeat section GC and push the resident over the upload limit.
+cat > "$pilot_build/exports.map" <<EOF
+{ global:
+    $(pilot_value marker_symbol);
+    $(pilot_value mount_callback_symbol);
+    $(pilot_value get_api_symbol);
+  local: *;
+};
+EOF
+
+# Keep the proven a6700 backend unchanged. These private Fsys RVAs and
+# identity checks belong only to ILCE-7CM2 firmware 2.01.
+pilot_backend="$pilot_root/patch"
+pilot_extra_inputs=()
+if [ "$pilot_model" = a7c2 ]; then
+    pilot_backend="$pilot_root/patch/a7c2"
+    pilot_extra_inputs=("$pilot_backend/pilot_fsys_native.c"
+                        "$pilot_backend/pilot_elf_guard.c"
+                        "$pilot_root/tools/runtime/pilot_sha256.c")
+fi
+
 for pilot_input in \
-    "$pilot_root/patch/pilot_entry.c" \
-    "$pilot_root/patch/pilot_fsys.c" \
+    "$pilot_backend/pilot_entry.c" \
+    "$pilot_backend/pilot_fsys.c" \
     "$pilot_root/patch/pilot_time.c" \
     "$pilot_root/patch/pilot_api.c" \
-    "$pilot_root/patch/pilot_memory.c" \
+    "$pilot_backend/pilot_memory.c" \
     "$pilot_root/patch/pilot_cp_mem.c" \
-    "$pilot_root/patch/pilot_module_dir.c" \
-    "$pilot_root/patch/pilot_module_files.c" \
-    "$pilot_root/patch/pilot_modules.c"; do
+    "$pilot_backend/pilot_module_dir.c" \
+    "$pilot_backend/pilot_module_files.c" \
+    "$pilot_backend/pilot_modules.c" "${pilot_extra_inputs[@]}"; do
     pilot_object="$pilot_build/$(basename "${pilot_input%.c}").o"
     # A modern cross gcc ships its own glibc headers (2.38+, __isoc23_*
     # redirections); those must not win over the camera sysroot (glibc 2.25).
@@ -48,6 +70,7 @@ done
 pilot_link_flags=(
     -Wl,--build-id=none -Wl,--hash-style=gnu
     -Wl,--gc-sections -Wl,--strip-all
+    -Wl,--version-script="$pilot_build/exports.map"
 )
 if "$pilot_cc" -fuse-ld=lld -shared -Wl,-soname,pilot_ld_probe.so \
         -o /dev/null -x c /dev/null 2>/dev/null; then

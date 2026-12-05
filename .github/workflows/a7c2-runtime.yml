@@ -1,0 +1,27 @@
+name: A7C II runtime host tests
+on:
+  pull_request:
+    paths:
+      - 'patch/**'
+      - 'models.json'
+      - 'tools/pilot_tool/models.py'
+      - '.github/workflows/a7c2-runtime.yml'
+  push:
+    paths:
+      - 'patch/**'
+      - 'models.json'
+      - 'tools/pilot_tool/models.py'
+      - '.github/workflows/a7c2-runtime.yml'
+permissions:
+  contents: read
+jobs:
+  host:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python3 patch/tests/test_a7c2_runtime.py
+      - run: python3 tools/pilot_tool/models.py --check
+      - run: bash -n patch/build_pilot_dso.sh

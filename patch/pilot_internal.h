@@ -1,3 +1,6 @@
+#if defined(PILOT_MODEL_A7C2)
+#include "a7c2/pilot_internal.h"
+#else
 #ifndef PILOT_INTERNAL_H
 #define PILOT_INTERNAL_H
 
@@ -184,3 +187,5 @@ void pilot_runtime_mount_worker(struct pilot_mount_args mount_args,
                                 char drive_letter);
 
 #endif
+
+#endif /* PILOT_MODEL_A7C2 */

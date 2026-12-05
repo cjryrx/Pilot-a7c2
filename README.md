@@ -1,5 +1,11 @@
 # Pilot
 
+本仓库由 **cjryrx** 维护，Fork 自 **uz（UzLung1435）** 的 [Pilot-a7c2](https://github.com/UzLung1435/Pilot-a7c2)。该项目又派生自 **wangzy（Himpq）** 的 [Pilot](https://github.com/Himpq/Pilot)。
+
+**cjryrx、uz 和 wangzy 并非同一个人。** 原项目及 A7C II 适配的作者归属保留；本 Fork 的修改由 cjryrx 维护，不代表上游作者认可或提供支持。GitHub 个人资料未给 cjryrx 设置单独的显示昵称，因此这里使用账号名。
+
+本 Fork 整理了 A7C II 2.01 的 SD 识别、原生文件读写、模块加载检查和失败处理修复。代码及验证范围见 [A7C II 运行时修复说明](docs/A7C2_RUNTIME_STABILITY.md)。A6700 保留原有后端。当前提交是源码和测试，不包含机身固件、设备备份或预拍摄安装包；后文保留上游项目介绍，其中的功能和实机结论不自动代表本 Fork 的全部组合已经验证。
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Platform](https://img.shields.io/badge/Platform-AArch64%20%2F%20BIONZ%20XR-blue)](docs/USAGE.md)
 
