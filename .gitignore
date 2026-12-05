@@ -8,3 +8,23 @@ __pycache__/
 /private/
 /modules/menu_ui/ida_tools/*
 /ap-*/
+
+# Source-only fork: firmware, device backups and compiled artifacts stay local.
+*.DAT
+*.dat
+*.bin
+*.img
+*.elf
+*.so
+*.zip
+*.7z
+*.tar
+*.gz
+*.xz
+*.dll
+*.exe
+**/appFw.so
+**/CPAPP*
+**/BODYDATA*
+**/sysroot/
+**/backups/

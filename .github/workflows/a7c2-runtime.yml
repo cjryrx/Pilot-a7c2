@@ -5,12 +5,16 @@ on:
       - 'patch/**'
       - 'models.json'
       - 'tools/pilot_tool/models.py'
+      - 'tools/check_source_release.py'
+      - '.gitignore'
       - '.github/workflows/a7c2-runtime.yml'
   push:
     paths:
       - 'patch/**'
       - 'models.json'
       - 'tools/pilot_tool/models.py'
+      - 'tools/check_source_release.py'
+      - '.gitignore'
       - '.github/workflows/a7c2-runtime.yml'
 permissions:
   contents: read
@@ -25,3 +29,4 @@ jobs:
       - run: python3 patch/tests/test_a7c2_runtime.py
       - run: python3 tools/pilot_tool/models.py --check
       - run: bash -n patch/build_pilot_dso.sh
+      - run: python3 tools/check_source_release.py
